@@ -2,7 +2,7 @@
 
 **English** | [日本語](README-ja.md)
 
-[![CI](https://github.com/otnc/tfjs-native/actions/workflows/ci.yml/badge.svg)](https://github.com/otnc/tfjs-native/actions/workflows/ci.yml)
+[![CI](https://github.com/betterlib/tfjs-native/actions/workflows/ci.yml/badge.svg)](https://github.com/betterlib/tfjs-native/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/tfjs-native.svg)](https://www.npmjs.com/package/tfjs-native)
 ![node](https://img.shields.io/badge/node-%3E%3D22-brightgreen)
 ![platform](https://img.shields.io/badge/platform-windows%20%7C%20linux%20%7C%20macos-lightgrey)

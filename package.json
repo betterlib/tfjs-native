@@ -16,7 +16,7 @@
   "author": "otoneko",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/tfjs-native.git"
+    "url": "git+https://github.com/betterlib/tfjs-native.git"
   },
   "type": "module",
   "exports": {
