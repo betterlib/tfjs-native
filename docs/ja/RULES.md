@@ -117,4 +117,4 @@ fix(native): free TFE_TensorHandle on dtype mismatch
 ## セキュリティ / 秘匿
 
 - libtensorflow のダウンロード元・チェックサムは固定し検証する（`scripts/install.mjs`）。
-- CI に長期シークレットを置かない（publish は OIDC、他は最小権限の `GITHUB_TOKEN`）。
+- このリポジトリに長期シークレットを置かない (publish は OIDC、リリースの push と作成は organization の `betterlib-bot` GitHub App のトークン、他は最小権限の `GITHUB_TOKEN`)。

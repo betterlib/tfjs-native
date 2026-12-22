@@ -278,12 +278,12 @@ fix(native): free TFE_TensorHandle on dtype mismatch
 ## Security / Secrets
 
 - Pin and verify the libtensorflow download source and checksum (`scripts/install.mjs`).
-- Keep no long-lived secrets in CI (publish uses OIDC; otherwise the least-privilege `GITHUB_TOKEN`).
+- Keep no long-lived secrets in this repository (publish uses OIDC; releases are pushed and created with the organization's `betterlib-bot` GitHub App token; otherwise the least-privilege `GITHUB_TOKEN`).
 :::
 
 :::kiritan{locale=ja}
 ## セキュリティ / 秘匿
 
 - libtensorflow のダウンロード元・チェックサムは固定し検証する（`scripts/install.mjs`）。
-- CI に長期シークレットを置かない（publish は OIDC、他は最小権限の `GITHUB_TOKEN`）。
+- このリポジトリに長期シークレットを置かない (publish は OIDC、リリースの push と作成は organization の `betterlib-bot` GitHub App のトークン、他は最小権限の `GITHUB_TOKEN`)。
 :::
